@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Mars Project",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-l", "3737", "C:\\Users\\steel\\Desktop"],
+      "port": 3737
+    }
+  ]
+}
